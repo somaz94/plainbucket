@@ -6,7 +6,15 @@ Bucket `photos` is the directory `<root>/photos`, and object `2026/trip.jpg` in 
 
 ![aws s3 sync uploads a small site to plainbucket, and ls and cat read the same objects straight from the data directory](examples/demo/demo.gif)
 
-plainbucket is a single binary with no runtime dependencies beyond the Go standard library, Cobra and a YAML parser. It is meant for one node: a laptop, a homelab box, or a Kubernetes pod with one volume. It does not replicate, erasure-code or version objects.
+plainbucket is a single binary with no runtime dependencies beyond the Go standard library, Cobra and a YAML parser. It is meant for one node: a laptop, a homelab box, or a Kubernetes pod with one volume.
+
+<br/>
+
+## When to Use It
+
+plainbucket fits data that should stay ordinary files on one machine: a CI cache such as the GitLab Runner's, Terraform state, a development S3 endpoint, backups on a NAS, or files a team shares through the web console. When the object server itself has to spread data over several disks or servers, use a distributed one such as Garage, SeaweedFS or Ceph's RGW instead. plainbucket also keeps no object versions or locks ([Not Implemented](docs/compatibility.md#not-implemented)).
+
+To move the buckets of a single-node MinIO server, see [docs/migrating-from-minio.md](docs/migrating-from-minio.md).
 
 <br/>
 
