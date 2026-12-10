@@ -2,6 +2,25 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased (2026-12-10)
+
+### Documentation
+
+- add a MinIO migration guide and say when to use plainbucket ([d0f0f8a](https://github.com/somaz94/plainbucket/commit/d0f0f8a8db6cc870eebea3ac6eaeb4bcd9253cc6))
+
+### Chores
+
+- **deps:** bump distroless/static-debian13 from `25ac8f0` to `aafe993` (#9) ([#9](https://github.com/somaz94/plainbucket/pull/9)) ([d9ad3c1](https://github.com/somaz94/plainbucket/commit/d9ad3c1868c3718a90dbc3832000117c8a4ffde5))
+- **deps:** bump the compat-minor group in /compat with 6 updates (#12) ([#12](https://github.com/somaz94/plainbucket/pull/12)) ([fb0d7d7](https://github.com/somaz94/plainbucket/commit/fb0d7d701b9e1a0e0c1aee49b857f122e34ffa3f))
+- **deps:** bump the compat-minor group in /compat with 4 updates (#11) ([#11](https://github.com/somaz94/plainbucket/pull/11)) ([e98d921](https://github.com/somaz94/plainbucket/commit/e98d9210c53f1758cecf3a86fe70dd25fd81ca33))
+- **deps:** bump the compat-minor group in /compat with 6 updates (#10) ([#10](https://github.com/somaz94/plainbucket/pull/10)) ([518e47e](https://github.com/somaz94/plainbucket/commit/518e47e9241e63ea7faad526c2fd4163e89c4c98))
+
+### Contributors
+
+- somaz
+
+<br/>
+
 ## [v0.11.1](https://github.com/somaz94/plainbucket/compare/v0.11.0...v0.11.1) (2026-11-18)
 
 ### Bug Fixes
